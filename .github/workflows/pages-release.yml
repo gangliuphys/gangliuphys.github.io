@@ -1,0 +1,60 @@
+name: Academic website release
+
+on:
+  workflow_dispatch:
+    inputs:
+      variant:
+        description: Artifact to deploy
+        type: choice
+        options:
+          - candidate
+          - legacy-a9fc22f
+        required: true
+      confirmation:
+        description: Enter 确认正式上线 after reviewing the requested deployment
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: academic-pages-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == '确认正式上线'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build and verify candidate
+        if: inputs.variant == 'candidate'
+        run: |
+          python site/build.py
+          python site/check_release.py check
+      - name: Rebuild legacy public artifact
+        if: inputs.variant == 'legacy-a9fc22f'
+        run: python site/check_release.py legacy-backup --output dist
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy approved artifact
+        id: publish
+        uses: actions/deploy-pages@v4

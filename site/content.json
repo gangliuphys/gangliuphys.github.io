@@ -1,0 +1,940 @@
+{
+  "profile": {
+    "name": {
+      "zh": "刘刚",
+      "en": "Gang Liu"
+    },
+    "role": {
+      "zh": "浙江大学物理学院 · 博士后",
+      "en": "Postdoctoral Fellow · School of Physics, Zhejiang University"
+    },
+    "headline": {
+      "zh": "混合量子系统中的非经典态与临界现象",
+      "en": "Nonclassical states and critical phenomena in hybrid quantum systems"
+    },
+    "intro": {
+      "zh": "我研究光与物质的相互作用，探索如何利用腔场、集体自旋和磁振子制备非经典态，以及量子临界性如何服务于精密测量。",
+      "en": "I study light–matter interactions, using cavity fields, collective spins, and magnons to explore how nonclassical states can be prepared and how quantum criticality can aid precision measurement."
+    },
+    "email": "gangliuphys@gmail.com",
+    "orcid": "https://orcid.org/0000-0001-5182-6222",
+    "scholar": "https://scholar.google.com/citations?user=dG1VrdMAAAAJ",
+    "github": "https://github.com/gangliuphys",
+    "cv": {
+      "zh": "/assets/liu_gang_cv_cn.pdf",
+      "en": "/assets/liu_gang_cv_en.pdf"
+    },
+    "portrait": "/assets/img/profile-sm.png",
+    "campus": {
+      "zh": "紫金港校区",
+      "en": "Zijingang Campus"
+    },
+    "researchgate": "https://www.researchgate.net/profile/Gang-Liu-88",
+    "affiliation": "https://physics.zju.edu.cn/",
+    "web_portrait": "/assets/img/profile-web.webp",
+    "avatar": "/assets/img/profile-avatar.webp"
+  },
+  "topics": [
+    {
+      "id": "quantum-magnonics",
+      "title": {
+        "zh": "量子磁振子学",
+        "en": "Quantum magnonics"
+      },
+      "keywords": {
+        "zh": [
+          "量子磁振子学",
+          "混合量子系统",
+          "非经典量子态",
+          "超导量子比特",
+          "压缩态",
+          "猫态"
+        ],
+        "en": [
+          "Quantum Magnonics",
+          "Hybrid Quantum Systems",
+          "Nonclassical Quantum States",
+          "Superconducting Qubits",
+          "Squeezed States",
+          "Cat States"
+        ]
+      },
+      "summary": {
+        "zh": "如何在腔场、磁振子与超导量子比特组成的系统中制备压缩态、猫态和纠缠态？",
+        "en": "How can coupled cavities, magnons, and superconducting qubits prepare squeezed, cat, and entangled states?"
+      },
+      "body": {
+        "zh": "我们研究由微波腔介导的磁振子–超导量子比特相互作用，探索制备磁振子非经典态的理论方案。相关研究包括双模磁振子的纠缠、猫态制备，以及磁振子量子态研究的专题综述。",
+        "en": "We study cavity-mediated interactions between magnons and superconducting qubits and develop theoretical protocols for nonclassical magnon states. Related work covers two-mode entanglement, magnon cat states, and a topical review of quantum magnonics."
+      },
+      "projects": [
+        "postdoctoral-fund",
+        "zhejiang-dys"
+      ]
+    },
+    {
+      "id": "quantum-criticality",
+      "title": {
+        "zh": "量子临界性与精密测量",
+        "en": "Quantum criticality and metrology"
+      },
+      "keywords": {
+        "zh": [
+          "量子临界性",
+          "量子相变",
+          "超辐射相变",
+          "量子计量",
+          "量子传感",
+          "量子 Rabi 模型"
+        ],
+        "en": [
+          "Quantum Criticality",
+          "Quantum Phase Transitions",
+          "Superradiant Phase Transition",
+          "Quantum Metrology",
+          "Quantum Sensing",
+          "Quantum Rabi Model"
+        ]
+      },
+      "summary": {
+        "zh": "量子临界点附近的涨落和响应如何改变压缩与估计精度？",
+        "en": "How do fluctuations and response near a quantum critical point shape squeezing and estimation precision?"
+      },
+      "body": {
+        "zh": "这条研究线关注量子 Rabi 模型及混合量子系统中的超辐射相变，研究临界点附近的磁振子压缩，并探索临界系统在量子计量中的应用。",
+        "en": "This research examines superradiant phase transitions in quantum Rabi models and hybrid quantum systems, magnon squeezing near criticality, and the use of critical systems in quantum metrology."
+      },
+      "projects": [
+        "nsfc-youth"
+      ]
+    },
+    {
+      "id": "collective-spins",
+      "title": {
+        "zh": "集体自旋与腔 QED",
+        "en": "Collective spins and cavity QED"
+      },
+      "keywords": {
+        "zh": [
+          "量子光学",
+          "腔量子电动力学",
+          "集体自旋",
+          "自旋压缩",
+          "量子纠缠"
+        ],
+        "en": [
+          "Quantum Optics",
+          "Cavity QED",
+          "Collective Spins",
+          "Spin Squeezing",
+          "Quantum Entanglement"
+        ]
+      },
+      "summary": {
+        "zh": "如何通过光介导的集体相互作用制备自旋压缩和多体纠缠？",
+        "en": "How can light-mediated collective interactions generate spin squeezing and multipartite entanglement?"
+      },
+      "body": {
+        "zh": "我们研究腔内原子系综的有效非线性相互作用，包括单轴和双轴扭转，以及高阶自旋动力学对多体纠缠生成的影响。",
+        "en": "We study effective nonlinear interactions in cavity-coupled atomic ensembles, including one- and two-axis twisting and the role of higher-order spin dynamics in generating multipartite entanglement."
+      },
+      "projects": [
+        "nsfc-spin"
+      ]
+    },
+    {
+      "id": "bosonic-encoding",
+      "title": {
+        "zh": "玻色编码与量子纠错",
+        "en": "Bosonic encoding and error correction"
+      },
+      "keywords": {
+        "zh": [
+          "GKP 态",
+          "玻色编码",
+          "量子纠错"
+        ],
+        "en": [
+          "GKP States",
+          "Bosonic Encoding",
+          "Quantum Error Correction"
+        ]
+      },
+      "summary": {
+        "zh": "磁振子模式能否作为玻色量子信息编码的载体？",
+        "en": "Can magnon modes serve as carriers of bosonically encoded quantum information?"
+      },
+      "body": {
+        "zh": "公开预印本讨论了在磁振子–超导量子比特混合系统中制备近似 GKP 态的理论协议，以及对编码逻辑态执行量子门的方案。",
+        "en": "The public preprint proposes protocols for approximate magnonic Gottesman–Kitaev–Preskill states and discusses operations on the encoded logical states."
+      },
+      "projects": [
+        "postdoctoral-fund"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "postdoctoral-fund",
+      "title": {
+        "zh": "基于磁振子混合量子系统的非经典态制备",
+        "en": "Preparation of Nonclassical States Based on Magnon Hybrid Quantum Systems"
+      },
+      "funder": {
+        "zh": "中国博士后科学基金面上项目",
+        "en": "China Postdoctoral Science Foundation General Program"
+      },
+      "role": "pi",
+      "start": "2026-12",
+      "end": "2028-06",
+      "number": null,
+      "source": null
+    },
+    {
+      "id": "nsfc-youth",
+      "title": {
+        "zh": "磁子-超导量子比特系统中超辐射相变的实现及应用",
+        "en": "Realization and Applications of Superradiant Phase Transition in Magnon-Superconducting Qubit Systems"
+      },
+      "funder": {
+        "zh": "国家自然科学基金青年（C）项目",
+        "en": "NSFC Youth Program (Category C)"
+      },
+      "role": "pi",
+      "start": "2027-01",
+      "end": "2029-12",
+      "number": "12605048",
+      "source": null
+    },
+    {
+      "id": "zhejiang-dys",
+      "title": {
+        "zh": "基于磁振子混合量子系统的量子态制备",
+        "en": "Quantum State Preparation Based on Magnon Hybrid Quantum Systems"
+      },
+      "funder": {
+        "zh": "浙江省杰出青年科学基金",
+        "en": "Zhejiang Provincial Natural Science Foundation for Distinguished Young Scholars"
+      },
+      "role": "member",
+      "start": "2025-01",
+      "end": "2027-12",
+      "number": "LR25A050001",
+      "source": null
+    },
+    {
+      "id": "nsfc-spin",
+      "title": {
+        "zh": "原子系综中高度自旋压缩态产生的研究",
+        "en": "Generation of Highly Spin-Squeezed States in Atomic Ensembles"
+      },
+      "funder": {
+        "zh": "国家自然科学基金青年科学基金项目",
+        "en": "NSFC Young Scientists Fund"
+      },
+      "role": "member",
+      "start": "2016-01",
+      "end": "2018-12",
+      "number": "11504273",
+      "source": "https://slxy.wzu.edu.cn/info/1032/1025.htm"
+    }
+  ],
+  "talks": [
+    {
+      "id": "wzu-2026",
+      "date": "2026-10-26",
+      "title": {
+        "zh": "磁振子–超导比特系统中宏观量子态制备的研究",
+        "en": "Macroscopic quantum state preparation in a magnon–superconducting-qubit system"
+      },
+      "original_title": "Hybrid Quantum Systems Based on Magnonics",
+      "venue": {
+        "zh": "温州大学数理学院",
+        "en": "School of Mathematics and Physics, Wenzhou University"
+      },
+      "kind": "invited",
+      "url": "https://slxy.wzu.edu.cn/info/1046/41796.htm"
+    },
+    {
+      "id": "wyss-2026",
+      "date": "2026-10",
+      "title": "Critically Enhanced Magnon Squeezing in a Magnon-Qubit System",
+      "venue": {
+        "zh": "2026 世界青年科学家峰会（温州）",
+        "en": "2026 World Young Scientist Summit (Wenzhou)"
+      },
+      "kind": "oral",
+      "url": "https://www.wyss.org.cn/",
+      "url_en": "https://www.wyss.org.cn/?lang=en",
+      "event_source": "https://www.wyss.org.cn/2024/cn/xwzx/xwzx/2026/10/27/323494.html",
+      "event_period": {
+        "zh": "会议日期 10 月 23–25 日",
+        "en": "Conference dates: October 23–25"
+      }
+    },
+    {
+      "id": "qo-2026",
+      "date": "2026-08",
+      "title": "Magnon squeezing near a quantum critical point in a cavity-magnon-qubit system",
+      "venue": {
+        "zh": "第二十二届全国量子光学学术会议（南京）",
+        "en": "22nd National Conference on Quantum Optics (Nanjing)"
+      },
+      "kind": "poster",
+      "url": "https://conf.koushare.com/conf/qo2026/page/11124",
+      "album": "nanjing-2026",
+      "paper": "critical-magnon-squeezing",
+      "event_period": {
+        "zh": "会议日期 8 月 7–11 日",
+        "en": "Conference dates: August 7–11"
+      }
+    },
+    {
+      "id": "lzu-2026",
+      "date": "2026-07",
+      "title": "Hybrid Quantum Systems Based on Magnonics",
+      "venue": {
+        "zh": "兰州大学物理科学与技术学院",
+        "en": "School of Physics and Technology, Lanzhou University"
+      },
+      "kind": "invited",
+      "url": "https://phy.lzu.edu.cn/",
+      "institution_link": "https://www.lzu.edu.cn/",
+      "album": "lanzhou-2026"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-postdoctoral-fund",
+      "date": "2026-11",
+      "type": "grant",
+      "record": "postdoctoral-fund",
+      "title": {
+        "zh": "获批中国博士后科学基金面上项目",
+        "en": "Awarded a China Postdoctoral Science Foundation General Program grant"
+      },
+      "original": true
+    },
+    {
+      "id": "news-wzu-2026",
+      "date": "2026-10-26",
+      "type": "talk",
+      "record": "wzu-2026",
+      "title": {
+        "zh": "受邀在温州大学数理学院作学术报告",
+        "en": "Invited talk at the School of Mathematics and Physics, Wenzhou University"
+      },
+      "original": true
+    },
+    {
+      "id": "news-wyss-2026",
+      "date": "2026-10",
+      "type": "talk",
+      "record": "wyss-2026",
+      "title": {
+        "zh": "在世界青年科学家峰会作口头报告",
+        "en": "Oral presentation at the World Young Scientist Summit"
+      },
+      "original": true
+    },
+    {
+      "id": "news-magnon-entanglement",
+      "date": "2026-10-07",
+      "type": "paper",
+      "record": "magnon-entanglement",
+      "title": {
+        "zh": "双模磁振子宏观纠缠论文发表于 Physical Review A",
+        "en": "Two-mode magnon entanglement paper published in Physical Review A"
+      },
+      "original": true
+    },
+    {
+      "id": "news-nsfc-youth",
+      "date": "2026-08",
+      "type": "grant",
+      "record": "nsfc-youth",
+      "title": {
+        "zh": "获批国家自然科学基金青年科学基金项目（C类）",
+        "en": "Awarded an NSFC Young Scientists Fund grant (Category C)"
+      },
+      "original": true
+    },
+    {
+      "id": "news-qo-2026",
+      "date": "2026-08",
+      "type": "talk",
+      "record": "qo-2026",
+      "title": {
+        "zh": "第二十二届全国量子光学学术会议张贴报告",
+        "en": "Poster at the 22nd National Conference on Quantum Optics"
+      },
+      "original": false
+    },
+    {
+      "id": "news-quantum-magnonics-review",
+      "date": "2026-07-30",
+      "type": "paper",
+      "record": "quantum-magnonics-review",
+      "title": {
+        "zh": "量子磁振子学受邀专题综述发布预印本（通讯作者）",
+        "en": "Invited topical review on quantum magnonics posted as a preprint (corresponding author)"
+      },
+      "original": true
+    },
+    {
+      "id": "news-lzu-2026",
+      "date": "2026-07",
+      "type": "talk",
+      "record": "lzu-2026",
+      "title": {
+        "zh": "受邀在兰州大学物理科学与技术学院作报告",
+        "en": "Invited talk at the School of Physics and Technology, Lanzhou University"
+      },
+      "original": true
+    },
+    {
+      "id": "news-two-mode-cat",
+      "date": "2026-06-24",
+      "type": "paper",
+      "record": "two-mode-cat",
+      "title": {
+        "zh": "双模磁振子 Schrödinger 猫态论文发布预印本",
+        "en": "Two-mode magnon Schrödinger cat-state preprint posted"
+      },
+      "original": true
+    },
+    {
+      "id": "news-magnon-gkp",
+      "date": "2026-04-30",
+      "type": "paper",
+      "record": "magnon-gkp",
+      "title": {
+        "zh": "磁振子 GKP 态论文发布预印本",
+        "en": "Magnonic GKP-state preprint posted"
+      },
+      "original": true
+    },
+    {
+      "id": "news-near-unitary-twisting",
+      "date": "2026-04-06",
+      "type": "paper",
+      "record": "near-unitary-twisting",
+      "title": {
+        "zh": "单轴扭转演化论文发表于 Physical Review A",
+        "en": "One-axis-twisting paper published in Physical Review A"
+      },
+      "original": true
+    },
+    {
+      "id": "news-magnon-squeezed-superposition",
+      "date": "2026-04-03",
+      "type": "paper",
+      "record": "magnon-squeezed-superposition",
+      "title": {
+        "zh": "磁振子压缩态及其叠加态论文发布预印本",
+        "en": "Preprint on magnonic squeezed states and their superposition posted"
+      },
+      "original": true
+    },
+    {
+      "id": "news-critical-magnon-squeezing",
+      "date": "2026-03-06",
+      "type": "paper",
+      "record": "critical-magnon-squeezing",
+      "title": {
+        "zh": "临界磁振子压缩论文发表于 Physical Review A",
+        "en": "Critical magnon squeezing paper published in Physical Review A"
+      },
+      "original": true
+    }
+  ],
+  "papers": [
+    {
+      "id": "magnon-entanglement",
+      "title": "Macroscopic entanglement between two magnon modes via two-tone driving of a superconducting qubit",
+      "authors": "R.-C. Yang*, Gang Liu*, G. Li, J. Li†",
+      "venue": "Phys. Rev. A 114, 043707 (2026)",
+      "year": 2026,
+      "status": "published",
+      "type": "article",
+      "doi": "10.1103/jtyx-xsgc",
+      "arxiv": "2605.06297",
+      "url": "https://journals.aps.org/pra/abstract/10.1103/jtyx-xsgc",
+      "topics": [
+        "quantum-magnonics"
+      ],
+      "featured": true,
+      "highlight": {
+        "zh": "提出用双频驱动超导量子比特产生两个磁振子模式之间的宏观纠缠，并给出一套检验纠缠的方案。",
+        "en": "This work proposes two-tone driving of a superconducting qubit to entangle two magnon modes and gives a scheme for detecting the entanglement."
+      },
+      "figure": {
+        "path": "/assets/img/papers/paper-02.png",
+        "alt": {
+          "zh": "双频驱动超导量子比特与两个磁振子模式的示意图和计算结果",
+          "en": "Schematic and calculated results for two magnon modes coupled to a two-tone-driven qubit"
+        },
+        "width": 900,
+        "height": 829
+      },
+      "pdf": "https://arxiv.org/pdf/2605.06297"
+    },
+    {
+      "id": "quantum-magnonics-review",
+      "title": "Quantum Magnonics: Quantum States Generation and Applications",
+      "authors": "Z.-X. Lu*, X. Zuo*, X.-L. Hei*, Gang Liu†, Z.-X. Liu†, Q. Guo†, P.-B. Li†, J. Li†",
+      "venue": "arXiv:2607.27771 (2026)",
+      "year": 2026,
+      "status": "preprint",
+      "type": "review",
+      "doi": null,
+      "arxiv": "2607.27771",
+      "url": "https://arxiv.org/abs/2607.27771",
+      "topics": [
+        "quantum-magnonics"
+      ],
+      "featured": false,
+      "highlight": {
+        "zh": "综述磁振子非经典态的制备方法，并讨论这些量子态在量子信息、传感与精密测量中的应用。",
+        "en": "This review surveys preparation protocols for nonclassical magnon states and their potential applications in quantum information, sensing, and metrology."
+      },
+      "pdf": "https://arxiv.org/pdf/2607.27771"
+    },
+    {
+      "id": "two-mode-cat",
+      "title": "Preparing two-mode magnonic Schrödinger cat states in a cavity-magnon-qubit system",
+      "authors": "G. Li*, Gang Liu*,†, R.-C. Yang, J. Li†",
+      "venue": "arXiv:2606.25511 (2026)",
+      "year": 2026,
+      "status": "preprint",
+      "type": "article",
+      "doi": null,
+      "arxiv": "2606.25511",
+      "url": "https://arxiv.org/abs/2606.25511",
+      "topics": [
+        "quantum-magnonics"
+      ],
+      "featured": false,
+      "pdf": "https://arxiv.org/pdf/2606.25511"
+    },
+    {
+      "id": "magnon-gkp",
+      "title": "Magnonic Gottesman-Kitaev-Preskill states",
+      "authors": "Z.-X. Lu*, Gang Liu*, M. Fadel, J. Li†",
+      "venue": "arXiv:2604.27565 (2026)",
+      "year": 2026,
+      "status": "preprint",
+      "type": "article",
+      "doi": null,
+      "arxiv": "2604.27565",
+      "url": "https://arxiv.org/abs/2604.27565",
+      "topics": [
+        "bosonic-encoding"
+      ],
+      "featured": true,
+      "highlight": {
+        "zh": "提出在磁振子–超导量子比特混合系统中制备近似 GKP 态的理论协议，并讨论对编码态进行逻辑门操作。",
+        "en": "The preprint proposes preparing approximate magnonic GKP states in a hybrid magnon–superconducting-qubit system and discusses logical gates on the encoded states."
+      },
+      "pdf": "https://arxiv.org/pdf/2604.27565"
+    },
+    {
+      "id": "magnon-squeezed-superposition",
+      "title": "Generation of magnonic squeezed state and its superposition in a hybrid qubit-magnon system",
+      "authors": "Gang Liu†, J. Liu, F. Qiao†, R.-C. Yang†",
+      "venue": "arXiv:2604.02924 (2026)",
+      "year": 2026,
+      "status": "preprint",
+      "type": "article",
+      "doi": null,
+      "arxiv": "2604.02924",
+      "url": "https://arxiv.org/abs/2604.02924",
+      "topics": [
+        "quantum-magnonics",
+        "bosonic-encoding"
+      ],
+      "featured": false,
+      "pdf": "https://arxiv.org/pdf/2604.02924"
+    },
+    {
+      "id": "near-unitary-twisting",
+      "title": "Engineering near-unitary one-axis-twisting evolution via a driven Tavis-Cummings model",
+      "authors": "J. Liu, Y. Mu, L. Song, Gang Liu, M. Wang†",
+      "venue": "Phys. Rev. A 113, 043710 (2026)",
+      "year": 2026,
+      "status": "published",
+      "type": "article",
+      "doi": "10.1103/jk8g-t1d8",
+      "arxiv": "2603.12043",
+      "url": "https://journals.aps.org/pra/abstract/10.1103/jk8g-t1d8",
+      "topics": [
+        "collective-spins"
+      ],
+      "featured": false,
+      "pdf": "https://arxiv.org/pdf/2603.12043"
+    },
+    {
+      "id": "critical-magnon-squeezing",
+      "title": "Magnon squeezing near a quantum critical point in a cavity-magnon-qubit system",
+      "authors": "Gang Liu, G. Li, R.-C. Yang, W. Xiong†, J. Li†",
+      "venue": "Phys. Rev. A 113, 033707 (2026)",
+      "year": 2026,
+      "status": "published",
+      "type": "article",
+      "doi": "10.1103/d2st-rr91",
+      "arxiv": "2509.24295",
+      "url": "https://doi.org/10.1103/d2st-rr91",
+      "topics": [
+        "quantum-criticality",
+        "quantum-magnonics"
+      ],
+      "featured": true,
+      "highlight": {
+        "zh": "利用有效磁振子–量子比特 Rabi 相互作用提出压缩态制备方案。计算显示，靠近基态超辐射相变临界点时，磁振子压缩增强。",
+        "en": "An effective magnon–qubit Rabi interaction generates squeezing in the model. The calculations predict stronger squeezing near the ground-state superradiant critical point."
+      },
+      "figure": {
+        "path": "/assets/img/papers/paper-03.png",
+        "alt": {
+          "zh": "临界磁振子压缩方案与计算结果",
+          "en": "Scheme and calculated results for critical magnon squeezing"
+        },
+        "width": 848,
+        "height": 668
+      },
+      "pdf": "https://arxiv.org/pdf/2509.24295"
+    },
+    {
+      "id": "robust-superradiance",
+      "title": "A²-robust superradiant phase transition in hybrid qubit-cavity optomechanics",
+      "authors": "Gang Liu, W. Xiong†",
+      "venue": "Phys. Rev. A 112, 063727 (2025)",
+      "year": 2025,
+      "status": "published",
+      "type": "article",
+      "doi": "10.1103/cf1d-wn4h",
+      "arxiv": null,
+      "url": "https://doi.org/10.1103/cf1d-wn4h",
+      "topics": [
+        "quantum-criticality"
+      ],
+      "featured": true,
+      "highlight": {
+        "zh": "在量子比特–腔光力混合模型中，理论分析表明超辐射相变可以在不同 A² 项系数下发生。",
+        "en": "The hybrid qubit–cavity optomechanical model supports a superradiant phase transition over a range of coefficients for the A² term."
+      },
+      "figure": {
+        "path": "/assets/img/papers/paper-04.png",
+        "alt": {
+          "zh": "量子比特–腔光力混合系统中的超辐射相变图",
+          "en": "Figure for the superradiant phase transition in hybrid qubit–cavity optomechanics"
+        },
+        "width": 900,
+        "height": 527
+      }
+    },
+    {
+      "id": "magnon-cat",
+      "title": "Magnon cat states in a cavity-magnon-qubit system via two-magnon driving and dissipation",
+      "authors": "Gang Liu†, G. Li, H. Tang†, J. Li",
+      "venue": "Phys. Rev. A 112, 023709 (2025)",
+      "year": 2025,
+      "status": "published",
+      "type": "article",
+      "doi": "10.1103/zhgm-p3ss",
+      "arxiv": "2501.08675",
+      "url": "https://doi.org/10.1103/zhgm-p3ss",
+      "topics": [
+        "quantum-magnonics"
+      ],
+      "featured": true,
+      "highlight": {
+        "zh": "提出将双磁振子驱动与耗散结合以制备磁振子猫态，并分析它与光子模式的非高斯纠缠。",
+        "en": "The protocol combines two-magnon driving with dissipation to prepare a magnon cat state and analyzes its non-Gaussian entanglement with the photonic mode."
+      },
+      "figure": {
+        "path": "/assets/img/papers/paper-05.png",
+        "alt": {
+          "zh": "磁振子猫态制备方案及结果图",
+          "en": "Scheme and results for preparing magnon cat states"
+        },
+        "width": 900,
+        "height": 662
+      },
+      "pdf": "https://arxiv.org/pdf/2501.08675"
+    },
+    {
+      "id": "kerr-magnons",
+      "title": "Switchable superradiant phase transition with Kerr magnons",
+      "authors": "Gang Liu, W. Xiong†, Z.-J. Ying†",
+      "venue": "Phys. Rev. A 108, 033704 (2023)",
+      "year": 2023,
+      "status": "published",
+      "type": "article",
+      "doi": "10.1103/PhysRevA.108.033704",
+      "arxiv": "2302.07163",
+      "url": "https://link.aps.org/doi/10.1103/PhysRevA.108.033704",
+      "topics": [
+        "quantum-criticality",
+        "quantum-magnonics"
+      ],
+      "featured": false,
+      "highlight": {
+        "zh": "理论分析表明，磁振子的 Kerr 非线性可产生两个稳定的超辐射分支，使外场能够开关超辐射相变。",
+        "en": "The model predicts two stable superradiant branches from the magnon Kerr nonlinearity, allowing an external field to switch the transition."
+      },
+      "figure": {
+        "path": "/assets/img/papers/paper-06.png",
+        "alt": {
+          "zh": "Kerr 磁振子体系的可切换超辐射相变图",
+          "en": "Figure for switchable superradiance in a Kerr-magnon system"
+        },
+        "width": 900,
+        "height": 626
+      },
+      "pdf": "https://arxiv.org/pdf/2302.07163"
+    },
+    {
+      "id": "cubic-spin-entanglement",
+      "title": "Entangling spins using cubic nonlinear dynamics",
+      "authors": "L. Wang, Y. Wang, Y. Cheng, Z. Yan, L. Xie, Gang Liu, J. Fan, D. Wang, Y. Song, L. He, W. Xiong, M. Wang",
+      "venue": "arXiv:2301.04520 (2023)",
+      "year": 2023,
+      "status": "preprint",
+      "type": "article",
+      "doi": null,
+      "arxiv": "2301.04520",
+      "url": "https://arxiv.org/abs/2301.04520",
+      "topics": [
+        "collective-spins"
+      ],
+      "featured": false,
+      "pdf": "https://arxiv.org/pdf/2301.04520"
+    },
+    {
+      "id": "critical-rabi-metrology",
+      "title": "Critical Quantum Metrology in the Non-Linear Quantum Rabi Model",
+      "authors": "Z.-J. Ying, S. Felicetti, Gang Liu, D. Braak",
+      "venue": "Entropy 24(8), 1015 (2022)",
+      "year": 2022,
+      "status": "published",
+      "type": "article",
+      "doi": "10.3390/e24081015",
+      "arxiv": "2206.08410",
+      "url": "https://www.mdpi.com/1099-4300/24/8/1015",
+      "topics": [
+        "quantum-criticality"
+      ],
+      "featured": false,
+      "pdf": "https://arxiv.org/pdf/2206.08410"
+    },
+    {
+      "id": "spin-squeezing",
+      "title": "Spin squeezing via one- and two-axis twisting induced by a single off-resonance stimulated Raman scattering in a cavity",
+      "authors": "Gang Liu, Y.-N. Wang, L.-F. Yan, N.-Q. Jiang, W. Xiong, M.-F. Wang†",
+      "venue": "Phys. Rev. A 99, 043840 (2019)",
+      "year": 2019,
+      "status": "published",
+      "type": "article",
+      "doi": "10.1103/PhysRevA.99.043840",
+      "arxiv": "1812.03463",
+      "url": "https://link.aps.org/doi/10.1103/PhysRevA.99.043840",
+      "topics": [
+        "collective-spins"
+      ],
+      "featured": true,
+      "highlight": {
+        "zh": "单个离共振受激拉曼散射过程可在腔内原子系综中诱导单轴和双轴扭转，为制备集体自旋压缩态提供方案。",
+        "en": "A single off-resonance stimulated Raman process induces one- and two-axis twisting in a cavity-coupled ensemble, providing a route to collective spin squeezing."
+      },
+      "figure": {
+        "path": "/assets/img/papers/paper-07.png",
+        "alt": {
+          "zh": "腔内原子系综的拉曼散射与自旋压缩方案图",
+          "en": "Raman-scattering and spin-squeezing scheme in a cavity-coupled ensemble"
+        },
+        "width": 900,
+        "height": 683
+      },
+      "pdf": "https://arxiv.org/pdf/1812.03463"
+    }
+  ],
+  "updated": "2026-12-08",
+  "biography": [
+    {
+      "id": "experience",
+      "start": "2024-07",
+      "end": null,
+      "title": {
+        "zh": "博士后",
+        "en": "Postdoctoral Fellow"
+      },
+      "university": {
+        "zh": "浙江大学",
+        "en": "Zhejiang University"
+      },
+      "unit": {
+        "zh": "物理学院",
+        "en": "School of Physics"
+      },
+      "url": "https://www.zju.edu.cn/",
+      "research": {
+        "zh": "磁振子混合量子系统中的非经典态制备（猫态、压缩态、GKP 态）／量子相变调控／量子纠错",
+        "en": "Nonclassical magnonic states (cat, squeezed, and GKP states) in hybrid quantum systems, control of quantum phase transitions, and quantum error correction"
+      }
+    },
+    {
+      "id": "phd",
+      "start": "2020-09",
+      "end": "2024-06",
+      "title": {
+        "zh": "理学博士",
+        "en": "Ph.D. in Physics"
+      },
+      "university": {
+        "zh": "兰州大学",
+        "en": "Lanzhou University"
+      },
+      "unit": {
+        "zh": "物理科学与技术学院 · 理论物理专业",
+        "en": "School of Physics and Technology · Theoretical Physics"
+      },
+      "url": "https://www.lzu.edu.cn/",
+      "research": {
+        "zh": "自旋压缩态制备／超辐射相变调控",
+        "en": "Spin-squeezed state preparation and control of superradiant phase transitions"
+      }
+    },
+    {
+      "id": "masters",
+      "start": "2016-09",
+      "end": "2019-06",
+      "title": {
+        "zh": "理学硕士",
+        "en": "M.Sc. in Physics"
+      },
+      "university": {
+        "zh": "温州大学",
+        "en": "Wenzhou University"
+      },
+      "unit": {
+        "zh": "物理与电子信息工程学院 · 凝聚态物理专业",
+        "en": "School of Physics and Electronic Information · Condensed Matter Physics"
+      },
+      "url": "https://www.wzu.edu.cn/",
+      "research": {
+        "zh": "腔量子电动力学，自旋压缩态与纠缠态制备",
+        "en": "Cavity QED, spin-squeezed and entangled state preparation"
+      }
+    },
+    {
+      "id": "bachelors",
+      "start": "2012-09",
+      "end": "2016-06",
+      "title": {
+        "zh": "理学学士",
+        "en": "B.Sc. in Physics"
+      },
+      "university": {
+        "zh": "陇东学院",
+        "en": "Longdong University"
+      },
+      "unit": {
+        "zh": "电气工程学院 · 物理师范专业",
+        "en": "School of Electrical Engineering · Physics Education"
+      },
+      "url": "https://www.ldxy.edu.cn/",
+      "research": null
+    }
+  ],
+  "albums": [
+    {
+      "id": "nanjing-2026",
+      "date": "2026-08",
+      "title": {
+        "zh": "第二十二届全国量子光学学术会议（南京）",
+        "en": "22nd National Conference on Quantum Optics (Nanjing)"
+      },
+      "talk": "qo-2026",
+      "photos": [
+        {
+          "number": 7,
+          "caption": {
+            "zh": "和熊伟教授合影",
+            "en": "With Prof. Wei Xiong"
+          },
+          "height": 466
+        },
+        {
+          "number": 6,
+          "caption": {
+            "zh": "和熊伟课题组成员合影",
+            "en": "With members of Prof. Wei Xiong’s group"
+          },
+          "height": 466
+        },
+        {
+          "number": 5,
+          "caption": {
+            "zh": "和王明锋教授合影",
+            "en": "With Prof. Mingfeng Wang"
+          },
+          "height": 466
+        },
+        {
+          "number": 4,
+          "caption": {
+            "zh": "和王明锋课题组成员合影",
+            "en": "With members of Prof. Mingfeng Wang’s group"
+          },
+          "height": 466
+        }
+      ]
+    },
+    {
+      "id": "lanzhou-2026",
+      "date": "2026-07",
+      "title": {
+        "zh": "兰州大学学术报告",
+        "en": "Academic talk at Lanzhou University"
+      },
+      "talk": "lzu-2026",
+      "photos": [
+        {
+          "number": 3,
+          "caption": {
+            "zh": "兰州大学学术报告",
+            "en": "Academic talk at Lanzhou University"
+          },
+          "height": 466
+        }
+      ]
+    },
+    {
+      "id": "jie-li-group-2026",
+      "date": "2026-06",
+      "title": {
+        "zh": "李杰课题组上半年团建",
+        "en": "Group outing of the Jie Li group"
+      },
+      "photos": [
+        {
+          "number": 1,
+          "caption": {
+            "zh": "李杰课题组上半年团建",
+            "en": "Group outing of the Jie Li group"
+          },
+          "height": 466
+        },
+        {
+          "number": 2,
+          "caption": {
+            "zh": "李杰课题组上半年团建",
+            "en": "Group outing of the Jie Li group"
+          },
+          "height": 467
+        }
+      ]
+    }
+  ]
+}
