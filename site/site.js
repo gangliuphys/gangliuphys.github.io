@@ -1,5 +1,24 @@
 "use strict";
 
+function recoverImage(image) {
+  if (image.nodeName !== "IMG") return;
+  const original = image.getAttribute("data-image-fallback");
+  if (!original) return;
+  image.removeAttribute("data-image-fallback");
+  if (image.parentElement.tagName === "PICTURE") {
+    image.parentElement.querySelectorAll("source").forEach((source) => source.remove());
+  }
+  image.removeAttribute("srcset");
+  image.src = original;
+}
+
+document.addEventListener("error", (event) => recoverImage(event.target), true);
+document.querySelectorAll("img[data-image-fallback]").forEach((image) => {
+  if (image.complete && !image.naturalWidth && (image.currentSrc || image.loading !== "lazy")) {
+    recoverImage(image);
+  }
+});
+
 const chinese = document.documentElement.lang.startsWith("zh");
 const layout = document.documentElement.dataset.design;
 const locale = chinese ? "zh" : "en";

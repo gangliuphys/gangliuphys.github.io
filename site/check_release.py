@@ -31,9 +31,10 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        for attr in ("href", "src"):
+        for attr in ("href", "src", "data-image-fallback"):
             if attrs.get(attr):
                 self.urls.append(attrs[attr])
+        self.urls.extend(candidate.split()[0] for candidate in (attrs.get("srcset") or "").split(",") if candidate.strip())
         if attrs.get("id"):
             if attrs["id"] in self.ids:
                 self.duplicates.append(attrs["id"])

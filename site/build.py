@@ -75,7 +75,7 @@ def write_html(output, path, markup):
 
     filename = output / path.lstrip("/") / "index.html"
     filename.parent.mkdir(parents=True, exist_ok=True)
-    portable = re.sub(r'(\b(?:href|src|data-root)=")(/[^"]*)', relative, markup)
+    portable = re.sub(r'(\b(?:href|src|srcset|data-root|data-image-fallback)=")(/[^"]*)', relative, markup)
     filename.write_text(portable, encoding="utf-8")
 
 
@@ -182,9 +182,9 @@ def layout(output, design, lang, key, body, title=None, description=None, physic
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{person_json}</script>
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site/style.css">
+<link rel="stylesheet" href="/assets/site/style.css?v=mobile-images-1">
 <script src="/assets/site/search-{lang}.js" defer></script>
-<script src="/assets/site/site.js" defer></script>
+<script src="/assets/site/site.js?v=mobile-images-1" defer></script>
 </head>
 <body data-root="/">
 <a class="skip" href="#main">{tr(lang, '跳到正文', 'Skip to content')}</a>
@@ -205,6 +205,18 @@ def layout(output, design, lang, key, body, title=None, description=None, physic
     write_html(output, path, markup)
 
 
+def optimized_image(optimized, fallback, attrs):
+    if optimized == fallback:
+        return f'<img src="{escape(optimized, quote=True)}" {attrs}>'
+    primary = escape(optimized, quote=True)
+    backup = escape(fallback, quote=True)
+    recovery = f'data-image-fallback="{backup}"'
+    if optimized.lower().endswith(".webp") and not fallback.lower().endswith(".webp"):
+        return (f'<picture><source type="image/webp" srcset="{primary}">'
+                f'<img src="{backup}" {recovery} {attrs}></picture>')
+    return f'<img src="{primary}" {recovery} {attrs}>'
+
+
 def identity(lang, design):
     name = loc(PROFILE, "name", lang)
     english_name = '<span class="english-name" lang="en">Gang Liu</span>' if lang == "zh" else ""
@@ -214,7 +226,9 @@ def identity(lang, design):
     contact = f'<div class="hero-contact"><span>{campus}</span>{email}</div>'
     headline = loc(PROFILE, "headline", lang)
     portrait_path, width, height = (PROFILE["web_portrait"], 432, 576) if design == "a" else (PROFILE["avatar"], 128, 128)
-    portrait = f'<img class="portrait" src="{portrait_path}" width="{width}" height="{height}" fetchpriority="high" alt="{tr(lang, "刘刚肖像", "Portrait of Gang Liu")}">'
+    portrait = optimized_image(portrait_path, PROFILE["portrait"],
+                               f'class="portrait" width="{width}" height="{height}" fetchpriority="high" '
+                               f'alt="{tr(lang, "刘刚肖像", "Portrait of Gang Liu")}"')
     links = href(PROFILE["cv"][lang], tr(lang, "下载简历", "Download CV"), "button", "download")
     for key, title in (("orcid", "ORCID"), ("scholar", "Google Scholar"), ("researchgate", "ResearchGate"), ("github", "GitHub")):
         links += href(PROFILE[key], title)
@@ -404,7 +418,8 @@ def album_cards(design, lang, full):
             alt = (loc(photo, "alt", lang) if photo.get("alt") else f'{title} · {caption}' if title != caption
                    else f'{title} · {tr(lang, "照片", "Photo")} {album["photos"].index(photo) + 1}')
             original, thumbnail = ("/" + path.lstrip("/") for path in photo_paths(photo))
-            thumb = f'<img src="{thumbnail}" alt="{alt}" width="{photo.get("width", 700)}" height="{photo["height"]}" loading="lazy" decoding="async">'
+            thumb = optimized_image(thumbnail, original,
+                                    f'alt="{alt}" width="{photo.get("width", 700)}" height="{photo["height"]}" loading="lazy" decoding="async"')
             link = href(original if full else target, thumb,
                         "photo-link", f'data-album="{key}"' if full else "")
             photos.append(f'<figure>{link}<figcaption>{when(photo.get("date") or album["date"])} · {caption}</figcaption></figure>')

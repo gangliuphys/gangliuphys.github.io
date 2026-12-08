@@ -48,6 +48,7 @@ h3 { font-size: 1.09rem; }
 .button { color: var(--paper); background: var(--accent); padding: .65rem .95rem; text-decoration: none; font-weight: 650; border-radius: .25rem; }
 .button:hover { color: var(--paper); filter: brightness(1.14); }
 .portrait-frame { width: min(100%, 326px); margin-inline: auto; background: var(--surface); border: 1px solid var(--line); padding: .55rem; }
+.portrait-frame > picture, .photo-link > picture { display: block; }
 .portrait { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 32%; }
 
 .keyword-band { margin-top: 2.8rem; border-top: 1px solid var(--line); }
@@ -110,7 +111,8 @@ h3 { font-size: 1.09rem; }
 [data-design="b"] .intro { color: var(--muted); }
 [data-design="b"] .hero .intro, .identity p { color: #c7ddd6; }
 .identity { display: flex; align-items: center; gap: .8rem; margin-bottom: 1.4rem; }
-.identity .portrait { width: 3.25rem; aspect-ratio: 1; border-radius: 50%; border: 1px solid #88bdae; }
+.identity > picture { flex: none; }
+.identity .portrait { width: 3.25rem; height: 3.25rem; aspect-ratio: 1; border-radius: 50%; border: 1px solid #88bdae; }
 .identity p { font-size: .81rem; }
 [data-design="b"] .hero .button { background: #a2e4cb; color: #102c2b; }
 [data-design="b"] .hero a:hover { color: #a2e4cb; }
